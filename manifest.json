@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Adaptive Smart Invert (Dark Mode Auto)",
-  1.0",
+  "1.0",
   "description": "Automatically darkens bright websites while keeping images normal.",
   "content_scripts": [
     {
