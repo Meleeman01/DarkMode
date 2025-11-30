@@ -1,0 +1,14 @@
+/* Applied *only when the script decides the page is too bright* */
+.darkmode .invertable {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+/* Don’t invert anything tagged as noinvert */
+.darkmode .noinvert {
+  filter: none !important;
+}
+
+/* Always preserve media */
+img, video, picture, canvas, svg {
+  filter: invert(1) hue-rotate(180deg);
+}
